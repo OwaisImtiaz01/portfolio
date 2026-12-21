@@ -98,7 +98,18 @@
         <!-- Status badge -->
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-medium mb-8 shadow-sm">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-          8th Semester Software Engineering Student | Seeking Internship
+          Software Engineering Student | Seeking Internship
+        </div>
+
+        <!-- Profile Picture -->
+        <div class="flex justify-center mb-7">
+          <div class="relative group">
+            <div class="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-emerald-500 via-cyan-400 to-blue-500 opacity-75 blur-md group-hover:opacity-100 transition duration-500"></div>
+            <div class="relative w-36 h-36 sm:w-40 sm:h-40 rounded-full p-1 bg-gradient-to-tr from-emerald-400 via-cyan-400 to-blue-500 shadow-2xl shadow-emerald-500/20">
+              <img src="profile.jpg" alt="Owais Imtiaz" class="w-full h-full object-cover object-top rounded-full border-4 border-[#0b0f19] group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <span class="absolute bottom-2 right-2 w-5 h-5 rounded-full bg-emerald-400 border-[3px] border-[#0b0f19] shadow-lg" title="Available for Internship"></span>
+          </div>
         </div>
 
         <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight">
@@ -106,7 +117,7 @@
         </h1>
         
         <p class="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
-          Passionate software engineering student at <span class="text-slate-200 font-medium">Ziauddin University (CGPA 3.0)</span> specializing in full-stack development, Python tooling, AI computer vision integration, and database systems.
+          Passionate software engineering student at <span class="text-slate-200 font-medium">Ziauddin University</span> specializing in full-stack development, Python tooling, AI computer vision integration, and database systems.
         </p>
 
         <!-- CTA buttons -->
@@ -126,14 +137,10 @@
         </div>
 
         <!-- Quick stats / Highlights -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-16 max-w-3xl mx-auto pt-8 border-t border-slate-800/60">
+        <div class="grid grid-cols-3 gap-4 mt-16 max-w-2xl mx-auto pt-8 border-t border-slate-800/60">
           <div class="text-center p-3">
-            <div class="text-2xl sm:text-3xl font-extrabold text-white font-mono">3.0</div>
-            <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Current CGPA</div>
-          </div>
-          <div class="text-center p-3">
-            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono">8th</div>
-            <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Semester BS-SE</div>
+            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono">BS-SE</div>
+            <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Ziauddin University</div>
           </div>
           <div class="text-center p-3">
             <div class="text-2xl sm:text-3xl font-extrabold text-cyan-400 font-mono">6+</div>
@@ -160,10 +167,10 @@
             Engineering software solutions with clean architecture and modern technology.
           </h3>
           <p>
-            I am an undergraduate Software Engineering student in my final semester at Ziauddin University, Karachi. Driven by a deep interest in practical software design, I have built multiple applications spanning secure local web file sharing, enterprise ERD & SQL systems, network architectures, and cryptographic utilities.
+            I am an undergraduate Software Engineering student at Ziauddin University, Karachi. Driven by a deep interest in practical software design, I have built multiple applications spanning secure local web file sharing, enterprise ERD & SQL systems, network architectures, and cryptographic utilities.
           </p>
           <p>
-            Currently, I am working on my capstone project: an AI-driven agricultural mobile and REST backend ecosystem that detects cotton leaf diseases using Vision Transformers and provides tailored remedy suggestions to farmers.
+            I have completed my capstone project: an AI-driven agricultural mobile and REST backend ecosystem that detects cotton leaf diseases using Vision Transformers and provides tailored remedy suggestions to farmers.
           </p>
           <p class="text-slate-400 text-sm">
             I am actively looking for an <strong class="text-emerald-400 font-semibold">internship or junior software engineering role</strong> where I can collaborate with talented engineering teams, contribute reliable code, and solve meaningful real-world challenges.
@@ -221,7 +228,7 @@
         <div class="grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-8 space-y-5">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-500/20 text-emerald-300 text-xs font-semibold tracking-wide uppercase">
-              <i class="fa-solid fa-seedling"></i> Final Year Project (In Progress)
+              <i class="fa-solid fa-seedling"></i> Final Year Project (Completed)
             </div>
 
             <h3 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">
@@ -283,10 +290,17 @@
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Project 1: File Sharing Web App -->
-        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 group">
+        <a href="https://github.com/OwaisImtiaz/File-Sharing-Web-App" target="_blank" rel="noopener noreferrer" class="glass-card p-6 rounded-2xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/40 group">
           <div>
-            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
-              <i class="fa-solid fa-share-nodes"></i>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-share-nodes"></i>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-700/80 text-xs font-mono text-slate-300 group-hover:text-cyan-400 group-hover:border-cyan-500/40 transition-colors">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </span>
             </div>
             <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cyan-300 transition-colors">File Sharing Web App</h3>
             <p class="text-slate-400 text-sm leading-relaxed mb-4">
@@ -300,7 +314,7 @@
               <span class="px-2.5 py-0.5 rounded text-xs font-mono bg-slate-800 text-slate-300">Local Network</span>
             </div>
           </div>
-        </div>
+        </a>
 
         <!-- Project 2: Secure File Encryption Tool -->
         <div class="glass-card p-6 rounded-2xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 group">
@@ -514,37 +528,15 @@
               Bachelor of Science in Software Engineering (BS-SE)
             </h3>
             <span class="px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 w-fit">
-              Present (8th Semester)
+              Present
             </span>
           </div>
           <p class="text-emerald-400 font-medium text-sm mb-2">
             Ziauddin University Faculty of Engineering, Science, Technology & Management
           </p>
           <div class="flex items-center gap-4 text-xs font-mono text-slate-400">
-            <span><strong class="text-white">Current CGPA:</strong> 3.0 / 4.0</span>
-            <span>&bull;</span>
             <span>Karachi, Pakistan</span>
           </div>
-        </div>
-
-        <!-- Intermediate -->
-        <div class="glass-card p-6 rounded-2xl border-l-4 border-l-cyan-400">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-            <h3 class="text-lg font-bold text-white">Intermediate (Pre-Engineering)</h3>
-            <span class="text-xs font-mono text-slate-400">Completed 2022</span>
-          </div>
-          <p class="text-slate-300 text-sm mb-2">Jinnah Government College Nazimabad, Karachi</p>
-          <span class="text-xs font-mono text-slate-400">Grade C</span>
-        </div>
-
-        <!-- Matriculation -->
-        <div class="glass-card p-6 rounded-2xl border-l-4 border-l-slate-600">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-            <h3 class="text-lg font-bold text-white">Matriculation (Science)</h3>
-            <span class="text-xs font-mono text-slate-400">Completed 2020</span>
-          </div>
-          <p class="text-slate-300 text-sm mb-2">Universal Grammar Secondary School</p>
-          <span class="text-xs font-mono text-emerald-400 font-semibold">Grade A</span>
         </div>
       </div>
     </section>
@@ -557,90 +549,136 @@
           <h2 class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase">Certifications</h2>
         </div>
         <span class="text-xs font-mono text-slate-400 hidden sm:inline-flex items-center gap-1.5">
-          <i class="fa-regular fa-file-pdf text-emerald-400"></i> Click card to view certificate PDF
+          <i class="fa-regular fa-file-pdf text-emerald-400"></i> Click "View PDF" to open certificate
         </span>
       </div>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        <!-- Python for Beginners -->
-        <a href="certificates/python-for-beginners-simplilearn.pdf" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-2xl flex items-center justify-between gap-4 group hover:border-emerald-500/50 hover:bg-slate-800/60 transition-all duration-300">
-          <div class="flex items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <i class="fa-brands fa-python text-xl"></i>
-            </div>
-            <div>
-              <h4 class="font-bold text-white text-sm group-hover:text-emerald-300 transition-colors">Python for Beginners</h4>
-              <p class="text-xs text-slate-400">Simplilearn &bull; Code: 8320146</p>
-            </div>
-          </div>
-          <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-700/80 flex items-center justify-center text-slate-400 group-hover:text-emerald-400 group-hover:border-emerald-500/40 shrink-0 transition-colors">
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </span>
-        </a>
+      <div class="glass-card rounded-2xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-800 bg-slate-900/70 text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                <th class="py-4 px-5">#</th>
+                <th class="py-4 px-5">Certificate / Course</th>
+                <th class="py-4 px-5">Issuing Platform</th>
+                <th class="py-4 px-5">Completion Date</th>
+                <th class="py-4 px-5">Credential ID</th>
+                <th class="py-4 px-5 text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/70 text-sm">
+              <!-- 1. Python for Beginners -->
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-mono text-slate-500">01</td>
+                <td class="py-4 px-5 font-semibold text-white">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                      <i class="fa-brands fa-python"></i>
+                    </span>
+                    <span>Python for Beginners</span>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-slate-300">Simplilearn SkillUP</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-300 whitespace-nowrap">8 May 2025</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-400">8320146</td>
+                <td class="py-4 px-5 text-right whitespace-nowrap">
+                  <a href="certificates/python-for-beginners-simplilearn.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500 text-emerald-400 hover:text-slate-950 border border-emerald-500/30 text-xs font-semibold transition-all">
+                    <span>View PDF</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+              </tr>
 
-        <!-- Introduction to SQL -->
-        <a href="certificates/sql-simplilearn.pdf" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-2xl flex items-center justify-between gap-4 group hover:border-purple-500/50 hover:bg-slate-800/60 transition-all duration-300">
-          <div class="flex items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <i class="fa-solid fa-database text-xl"></i>
-            </div>
-            <div>
-              <h4 class="font-bold text-white text-sm group-hover:text-purple-300 transition-colors">Introduction to SQL</h4>
-              <p class="text-xs text-slate-400">Simplilearn &bull; Code: 7605091</p>
-            </div>
-          </div>
-          <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-700/80 flex items-center justify-center text-slate-400 group-hover:text-purple-400 group-hover:border-purple-500/40 shrink-0 transition-colors">
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </span>
-        </a>
+              <!-- 2. Introduction to SQL -->
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-mono text-slate-500">02</td>
+                <td class="py-4 px-5 font-semibold text-white">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center shrink-0">
+                      <i class="fa-solid fa-database"></i>
+                    </span>
+                    <span>Introduction to SQL</span>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-slate-300">Simplilearn SkillUP</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-300 whitespace-nowrap">27 Nov 2024</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-400">7605091</td>
+                <td class="py-4 px-5 text-right whitespace-nowrap">
+                  <a href="certificates/sql-simplilearn.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-500/10 hover:bg-purple-500 text-purple-400 hover:text-slate-950 border border-purple-500/30 text-xs font-semibold transition-all">
+                    <span>View PDF</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+              </tr>
 
-        <!-- Data Structures (Coursera) -->
-        <a href="certificates/data-structures-coursera.pdf" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-2xl flex items-center justify-between gap-4 group hover:border-blue-500/50 hover:bg-slate-800/60 transition-all duration-300">
-          <div class="flex items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <i class="fa-solid fa-diagram-project text-xl"></i>
-            </div>
-            <div>
-              <h4 class="font-bold text-white text-sm group-hover:text-blue-300 transition-colors">Data Structures</h4>
-              <p class="text-xs text-slate-400">UC San Diego / Coursera</p>
-            </div>
-          </div>
-          <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-700/80 flex items-center justify-center text-slate-400 group-hover:text-blue-400 group-hover:border-blue-500/40 shrink-0 transition-colors">
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </span>
-        </a>
+              <!-- 3. Linux Tutorial -->
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-mono text-slate-500">03</td>
+                <td class="py-4 px-5 font-semibold text-white">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                      <i class="fa-brands fa-linux"></i>
+                    </span>
+                    <span>Linux Tutorial</span>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-slate-300">Great Learning Academy</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-300 whitespace-nowrap">Oct 2024</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-400">ZBULWPOA</td>
+                <td class="py-4 px-5 text-right whitespace-nowrap">
+                  <a href="certificates/linux-tutorial-great-learning.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500 text-amber-400 hover:text-slate-950 border border-amber-500/30 text-xs font-semibold transition-all">
+                    <span>View PDF</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+              </tr>
 
-        <!-- Linux Tutorial -->
-        <a href="certificates/linux-tutorial-great-learning.pdf" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-2xl flex items-center justify-between gap-4 group hover:border-amber-500/50 hover:bg-slate-800/60 transition-all duration-300">
-          <div class="flex items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <i class="fa-brands fa-linux text-xl"></i>
-            </div>
-            <div>
-              <h4 class="font-bold text-white text-sm group-hover:text-amber-300 transition-colors">Linux Tutorial</h4>
-              <p class="text-xs text-slate-400">Great Learning Academy</p>
-            </div>
-          </div>
-          <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-700/80 flex items-center justify-center text-slate-400 group-hover:text-amber-400 group-hover:border-amber-500/40 shrink-0 transition-colors">
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </span>
-        </a>
+              <!-- 4. Data Structures -->
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-mono text-slate-500">04</td>
+                <td class="py-4 px-5 font-semibold text-white">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center shrink-0">
+                      <i class="fa-solid fa-diagram-project"></i>
+                    </span>
+                    <span>Data Structures</span>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-slate-300">UC San Diego (Coursera)</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-300 whitespace-nowrap">21 Mar 2024</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-400">WTP5UQA3VM8D</td>
+                <td class="py-4 px-5 text-right whitespace-nowrap">
+                  <a href="certificates/data-structures-coursera.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-500/10 hover:bg-blue-500 text-blue-400 hover:text-slate-950 border border-blue-500/30 text-xs font-semibold transition-all">
+                    <span>View PDF</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+              </tr>
 
-        <!-- Basics of HTML/CSS -->
-        <a href="certificates/html-css-openweaver.pdf" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-2xl flex items-center justify-between gap-4 group hover:border-rose-500/50 hover:bg-slate-800/60 transition-all duration-300">
-          <div class="flex items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
-              <i class="fa-brands fa-html5 text-xl"></i>
-            </div>
-            <div>
-              <h4 class="font-bold text-white text-sm group-hover:text-rose-300 transition-colors">Basics of HTML/CSS</h4>
-              <p class="text-xs text-slate-400">OpenWeaver &bull; ID: 95870153252427</p>
-            </div>
-          </div>
-          <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-700/80 flex items-center justify-center text-slate-400 group-hover:text-rose-400 group-hover:border-rose-500/40 shrink-0 transition-colors">
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </span>
-        </a>
+              <!-- 5. Basics of HTML/CSS for Beginners -->
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-mono text-slate-500">05</td>
+                <td class="py-4 px-5 font-semibold text-white">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-rose-500/10 text-rose-400 flex items-center justify-center shrink-0">
+                      <i class="fa-brands fa-html5"></i>
+                    </span>
+                    <span>Basics of HTML/CSS for Beginners</span>
+                  </div>
+                </td>
+                <td class="py-4 px-5 text-slate-300">OpenWeaver</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-300 whitespace-nowrap">27 Sep 2023</td>
+                <td class="py-4 px-5 font-mono text-xs text-slate-400">95870153252427</td>
+                <td class="py-4 px-5 text-right whitespace-nowrap">
+                  <a href="certificates/html-css-openweaver.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-rose-500/10 hover:bg-rose-500 text-rose-400 hover:text-slate-950 border border-rose-500/30 text-xs font-semibold transition-all">
+                    <span>View PDF</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -680,5 +718,3 @@
 
 </body>
 </html>
-
-
